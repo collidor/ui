@@ -1,68 +1,73 @@
 {
-    "name": "@collidor/ui",
-    "version": "3.0.0",
-    "description": "High-performance Web Component UI library with Golden Ratio relative spacing and OKLCH derived colors",
-    "files": [
-        "dist",
-        "src",
-        "!src/__tests__"
-    ],
-    "type": "module",
-    "main": "./dist/index.cjs",
-    "module": "./dist/index.js",
-    "types": "./src/index.ts",
-    "exports": {
-        ".": {
-            "types": "./src/index.ts",
-            "import": "./dist/index.js",
-            "require": "./dist/index.cjs"
-        },
-        "./globals": {
-            "types": "./src/globals.d.ts"
-        },
-        "./tokens.css": "./src/tokens.css"
+  "name": "@collidor/ui",
+  "version": "3.0.0",
+  "description": "High-performance Web Component UI library with Golden Ratio relative spacing and OKLCH derived colors",
+  "files": [
+    "dist",
+    "src",
+    "!src/__tests__"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
     },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/collidor/ui.git"
+    "./bundle": "./dist/bundle.js",
+    "./globals": {
+      "types": "./src/globals.d.ts"
     },
-    "publishConfig": {
-        "access": "public",
-        "provenance": true
-    },
-    "author": "Alykam Burdzaki <alykam@gmail.com> (https://alykam.com)",
-    "license": "MIT",
-    "dependencies": {
-        "lit": "^3.3.0"
-    },
-    "scripts": {
-        "dev": "vp dev",
-        "build": "vp build",
-        "test": "vp test run",
-        "release": "semantic-release",
-        "sync:jsr": "deno run --allow-read --allow-write ./sync.ts",
-        "build:docs": "npm --prefix docs-site run build",
-        "dev:docs": "npm --prefix docs-site run dev"
-    },
-    "devDependencies": {
-        "@semantic-release/changelog": "^6.0.3",
-        "@semantic-release/exec": "^6.0.3",
-        "@semantic-release/git": "^10.0.1",
-        "@types/jsdom": "^30.0.0",
-        "@types/node": "^24.13.4",
-        "jsdom": "^30.1.3",
-        "semantic-release": "^24.2.3",
-        "typescript": "~7.0.2",
-        "vite": "npm:@voidzero-dev/vite-plus-core@^0.3.1",
-        "vite-plus": "^0.3.1",
-        "vitest": "^5.0.0"
-    },
-    "directories": {
-        "doc": "docs"
-    },
-    "keywords": [],
-    "bugs": {
-        "url": "https://github.com/collidor/ui/issues"
-    },
-    "homepage": "https://github.com/collidor/ui#readme"
+    "./tokens.css": "./src/tokens.css"
+  },
+  "dependencies": {
+    "lit": "^3.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/collidor/ui.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "author": "Alykam Burdzaki <alykam@gmail.com> (https://alykam.com)",
+  "license": "MIT",
+  "peerDependencies": {
+    "lit": "^3.3.0"
+  },
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build && vp build --mode bundle",
+    "test": "vp test run",
+    "release": "semantic-release",
+    "sync:jsr": "deno run --allow-read --allow-write ./sync.ts",
+    "build:docs": "npm --prefix docs-site run build",
+    "dev:docs": "npm --prefix docs-site run dev"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/exec": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^24.13.4",
+    "jsdom": "^30.1.3",
+    "semantic-release": "^24.2.3",
+    "typescript": "~7.0.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@^0.3.1",
+    "vite-plus": "^0.3.1",
+    "vitest": "^5.0.0",
+    "lit": "^3.3.0"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/collidor/ui/issues"
+  },
+  "homepage": "https://github.com/collidor/ui#readme"
 }
