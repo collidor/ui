@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/collidor/ui/compare/v3.0.0...v3.0.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* bundle mode ([476c087](https://github.com/collidor/ui/commit/476c087773b06693cb8c84b448219b869a1ff47d))
+
 # [3.0.0](https://github.com/collidor/ui/compare/v2.0.0...v3.0.0) (2026-11-26)
 
 
